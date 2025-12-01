@@ -1,0 +1,20 @@
+# AI & Agents
+langchain
+langchain-google-genai
+langgraph
+
+# Data Science & Visualization
+matplotlib
+mplfinance
+pandas
+pandas_ta
+
+# Trading & APIs
+ccxt
+requests
+
+# Utilities
+geopy
+pydantic
+pytest
+python-dotenv
